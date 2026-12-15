@@ -22,4 +22,4 @@ No tiene que ser un pódcast. Pueden crear un canal de reseñas de videojuegos, 
 
 Suban a su repositorio de GitHub `index.html`, `rss.xml`, `podcast.xsl`, `episodios.html`, `estilos.css`, los recursos locales que utilicen y un **`README.md`**. En el README expliquen la temática, cómo generar y abrir la página, y cómo comprobar los recursos. Incluyan una captura del resultado y, si usaron recursos externos, indiquen su fuente y licencia. Si alguna URL usa `localhost` o `127.0.0.1`, expliquen qué puerto debe usar quien pruebe el proyecto en su equipo.
 
-**Entreguen en el campus el enlace directo a la carpeta de la actividad** y comprueben que la profesora tiene acceso.
+**Entreguen en el campus el enlace directo a la carpeta de la actividad.**
